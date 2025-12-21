@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Start Backend Server",
+			"command": "npm install && node server.js",
+			"group": "build"
+		}
+	]
+}
